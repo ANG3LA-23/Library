@@ -1,0 +1,152 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: arial,sans-serif;
+    color: #243247;
+    background: #f3f6fa;
+}
+.header{
+    background: #173b67;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+.header h1{
+    margin: 0;
+}
+.header h1 img {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 8px;
+    width: 150px;
+    height: auto;
+}
+.header p{
+    margin-bottom: 0;
+    font-size: large;
+}
+.navigation{
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  background: #ffffff;
+}
+.navigation a{
+    color: #173b67;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+.navigation a:hover{
+    background: #dce9f8;
+    outline: 2px solid #173b67;
+}
+.navigation a:focus{
+    background: gray;
+    outline: 2px solid beige;
+}
+.container{
+    width: min(1100px,92%);
+    margin: 28px auto;
+}
+.section {
+    margin-bottom: 32px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 16px;
+}
+.card{
+    background:white ;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000012;
+}
+.card p{
+    font-size: 28px;
+    font-weight:bold ;
+    margin-bottom: 0;
+}
+input[type="search"] {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #9aa9ba;
+    border-radius: 5px;
+    font: inherit;
+}
+.Book-form {
+max-width: 780px;
+    background: white;
+    padding: 24px;
+    border-radius:8px ;
+    box-shadow: 0 2px 8px #121111d3 ;
+}
+.Form-group {
+    margin-bottom: 16px;
+}
+.Form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+.Form-group input,
+.Form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9aa9ba;
+    border-radius: 5px;
+    font: inherit;
+}
+.Form-group button {
+    padding: 8px 16px;
+    background: #173b67;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    display: block;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+.table-wrapper{
+    overflow-x: auto;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th,
+td{
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d5deea;
+}
+th{
+    background: #e4edf8;
+}
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #173b67;
+    color: white;
+}
+@media (max-width:600px) {
+    .cards{
+        grid-template-columns: 1fr;
+    }
+    .container {
+        width: 94%;
+    }
+}
+    
+    
